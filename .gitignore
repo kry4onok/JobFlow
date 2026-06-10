@@ -1,0 +1,10 @@
+.gradle/
+build/
+out/
+.idea/
+*.iml
+
+.env
+*.log
+
+docker/postgres-data/
